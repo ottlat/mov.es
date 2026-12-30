@@ -1,0 +1,154 @@
+# Inventario de canales
+# Repositorio: ottlat/mov.es
+# Fuente: epg.xml publicado en la rama gh-pages
+# Total de canales: 149
+# tvg-id | tvg-name
+movistar.es.la.1 | LA 1
+movistar.es.la.2 | LA 2
+movistar.es.antena.3 | Antena 3
+movistar.es.cuatro | Cuatro
+movistar.es.telecinco | Telecinco
+movistar.es.la.sexta | La Sexta
+movistar.es.la.septima | La Séptima
+movistar.es.movistar.plus | Movistar Plus
+movistar.es.m.vamos | M+ Vamos
+movistar.es.m.estrenos | M+ Estrenos
+movistar.es.m.hits | M+ Hits
+movistar.es.m.originales | M+ Originales
+movistar.es.m.documentales | M+ Documentales
+movistar.es.m.navidad | M+ Navidad
+movistar.es.m.thriller | M+ Thriller
+movistar.es.m.clasicos | M+ Clásicos
+movistar.es.m.accion | M+ Acción
+movistar.es.m.comedia | M+ Comedia
+movistar.es.m.drama | M+ Drama
+movistar.es.m.indie | M+ Indie
+movistar.es.m.cine.espanol | M+ Cine Español
+movistar.es.hbo.max.avances | HBO Max Avances
+movistar.es.skyshowtime.1 | SkyShowtime 1
+movistar.es.canal.flixole.1 | Canal FlixOlé 1
+movistar.es.canal.flixole.2 | Canal FlixOlé 2
+movistar.es.tcm | TCM
+movistar.es.axn.movies | AXN Movies
+movistar.es.bbc.series | BBC Series
+movistar.es.bbc.top.gear | BBC Top Gear
+movistar.es.squirrel | Squirrel
+movistar.es.be.mad | BE MAD
+movistar.es.star.channel | STAR Channel
+movistar.es.axn | AXN
+movistar.es.warner.tv | Warner TV
+movistar.es.comedy.central | Comedy Central
+movistar.es.calle.13 | Calle 13
+movistar.es.cosmo | COSMO
+movistar.es.scifi | SciFi
+movistar.es.veo7 | Veo7
+movistar.es.trece | TRECE
+movistar.es.energy | Energy
+movistar.es.factoria.de.ficcion | Factoría de Ficción
+movistar.es.neox | Neox
+movistar.es.atreseries | Atreseries
+movistar.es.m.vamos.2 | M+ Vamos 2
+movistar.es.m.vamos.3 | M+ Vamos 3
+movistar.es.primera.federacion | Primera Federación
+movistar.es.m.laliga | M+ LALIGA
+movistar.es.dazn.laliga | DAZN LALIGA
+movistar.es.laliga.tv.hypermotion | LALIGA TV HYPERMOTION
+movistar.es.m.laliga.2 | M+ LALIGA 2
+movistar.es.dazn.laliga.2 | DAZN LALIGA 2
+movistar.es.laliga.tv.hypermotion.2 | LALIGA TV HYPERMOTION 2
+movistar.es.m.liga.de.campeones | M+ Liga de Campeones
+movistar.es.m.liga.de.campeones.2 | M+ Liga de Campeones 2
+movistar.es.m.liga.de.campeones.3 | M+ Liga de Campeones  3
+movistar.es.m.deportes | M+ Deportes
+movistar.es.m.deportes.2 | M+ Deportes 2
+movistar.es.m.deportes.3 | M+ Deportes 3
+movistar.es.m.baloncesto | M+ Baloncesto
+movistar.es.m.baloncesto.2 | M+ Baloncesto 2
+movistar.es.m.golf | M+ Golf
+movistar.es.m.golf.2 | M+ Golf 2
+movistar.es.dazn.f1 | DAZN F1
+movistar.es.dazn.1 | DAZN 1
+movistar.es.dazn.2 | DAZN 2
+movistar.es.dazn.baloncesto | DAZN Baloncesto
+movistar.es.dazn.baloncesto.2 | DAZN Baloncesto 2
+movistar.es.dazn.baloncesto.3 | DAZN Baloncesto 3
+movistar.es.eurosport.1 | Eurosport 1
+movistar.es.eurosport.2 | Eurosport 2
+movistar.es.replay | Replay
+movistar.es.teledeporte | Teledeporte
+movistar.es.real.madrid.tv | Real Madrid TV
+movistar.es.caza.y.pesca | Caza y Pesca
+movistar.es.national.geographic | National Geographic
+movistar.es.nat.geo.wild | Nat Geo Wild
+movistar.es.bbc.history | BBC History
+movistar.es.discovery | Discovery
+movistar.es.bbc.earth | BBC Earth
+movistar.es.dmax | DMAX
+movistar.es.bbc.food | BBC Food
+movistar.es.bbc.lifestyle | BBC Lifestyle
+movistar.es.dkiss | DKISS
+movistar.es.divinity | Divinity
+movistar.es.nova | Nova
+movistar.es.mega | Mega
+movistar.es.ten | Ten
+movistar.es.baby.tv | Baby TV
+movistar.es.disney.channel | Disney Channel
+movistar.es.nick.jr | NICK JR
+movistar.es.nickelodeon | Nickelodeon
+movistar.es.dreamworks | Dreamworks
+movistar.es.boing | Boing
+movistar.es.clan.tve | Clan TVE
+movistar.es.mtv | MTV
+movistar.es.mezzo | Mezzo
+movistar.es.mezzo.live | Mezzo Live
+movistar.es.classica | Classica
+movistar.es.24.horas | 24 Horas
+movistar.es.bbc.news | BBC News
+movistar.es.cnn.int | CNN Int
+movistar.es.euronews | Euronews
+movistar.es.al.jazeera.english | Al Jazeera English
+movistar.es.france24.fr | FRANCE24 (FR)
+movistar.es.1.1.internacional | 1+1 Internacional
+movistar.es.cnbc | CNBC
+movistar.es.tv5monde | TV5MONDE
+movistar.es.bloomberg | Bloomberg
+movistar.es.el.toro.tv | El Toro TV
+movistar.es.negocios.tv | Negocios TV
+movistar.es.cgtn.espanol | CGTN Español
+movistar.es.ucl | UCL
+movistar.es.canal.red | Canal RED
+movistar.es.canal.sur.andalucia | Canal Sur Andalucía
+movistar.es.tvg.europa | TVG Europa
+movistar.es.canal.extremadura.sat | Canal Extremadura Sat
+movistar.es.tv3.cat | TV3 Cat
+movistar.es.aragon.tv.int | Aragón TV Int
+movistar.es.telemadrid.int | Telemadrid Int.
+movistar.es.etb1on | etb1ON
+movistar.es.etb2on | etb2ON
+movistar.es.m.laliga.3 | M+ LALIGA 3
+movistar.es.m.laliga.4 | M+ LALIGA 4
+movistar.es.laliga.tv.hypermotion.3 | LALIGA TV HYPERMOTION 3
+movistar.es.m.liga.de.campeones.4 | M+ Liga de Campeones  4
+movistar.es.m.liga.de.campeones.5 | M+ Liga de Campeones 5
+movistar.es.m.liga.de.campeones.6 | M+ Liga de Campeones 6
+movistar.es.m.liga.de.campeones.7 | M+ Liga de Campeones 7
+movistar.es.m.liga.de.campeones.8 | M+ Liga de Campeones 8
+movistar.es.m.liga.de.campeones.9 | M+ Liga de Campeones 9
+movistar.es.m.liga.de.campeones.10 | M+ Liga de Campeones 10
+movistar.es.m.liga.de.campeones.11 | M+ Liga de Campeones 11
+movistar.es.m.liga.de.campeones.12 | M+ Liga de Campeones 12
+movistar.es.m.liga.de.campeones.13 | M+ Liga de Campeones 13
+movistar.es.m.deportes.4 | M+ Deportes 4
+movistar.es.m.deportes.5 | M+ Deportes 5
+movistar.es.m.deportes.6 | M+ Deportes 6
+movistar.es.m.baloncesto.3 | M+ Baloncesto 3
+movistar.es.m.baloncesto.4 | M+ Baloncesto 4
+movistar.es.m.baloncesto.5 | M+ Baloncesto 5
+movistar.es.dazn.3 | DAZN 3
+movistar.es.dazn.4 | DAZN 4
+movistar.es.m.liga.de.campeones.14 | M+ Liga de Campeones 14
+movistar.es.m.liga.de.campeones.15 | M+ Liga de Campeones 15
+movistar.es.m.liga.de.campeones.16 | M+ Liga de Campeones 16
+movistar.es.m.liga.de.campeones.17 | M+ Liga de Campeones 17
+movistar.es.m.liga.de.campeones.18 | M+ Liga de Campeones 18
+movistar.es.m.liga.de.campeones.19 | M+ Liga de Campeones 19
