@@ -1,0 +1,15 @@
+{
+  "generatedAt": "2027-01-02T16:21:35.958Z",
+  "source": "Movistar Plus España EPG API",
+  "timezone": "UTC (+0000)",
+  "window": {
+    "firstMadridDate": "2027-01-02",
+    "days": 3
+  },
+  "totalChannels": 149,
+  "totalProgrammes": 9836,
+  "channelsWithProgramming": 149,
+  "duplicatesRemoved": 200,
+  "status": "actualizado",
+  "error": null
+}
